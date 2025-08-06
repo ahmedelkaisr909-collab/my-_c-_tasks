@@ -7,7 +7,7 @@ int min3(int a, int b, int c)
     {
         return a;
     }
-    else if (b < a && b < c)
+    else if (b <= a && b <= c)
     {
         return b;
     }
@@ -75,3 +75,4 @@ int main()
     sum = sum + count32 * 32;
     cout << "the biggest number we can form is " << sum;
 }
+
